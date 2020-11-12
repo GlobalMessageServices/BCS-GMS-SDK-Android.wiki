@@ -1,11 +1,11 @@
 ## Table of contents
 
-1. [Add Firebase cloud messaging to your project](https://github.com/kirillkotov/Push-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#add-firebase-cloud-messaging-to-your-project)
-1. [Get credentials for your app](https://github.com/kirillkotov/Push-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#get-credentials-for-your-app)
-1. [Add the SDK to your project](https://github.com/kirillkotov/Push-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#Add-the-SDK-to-your-project)
-1. [Extend the PushKFirebaseService](https://github.com/kirillkotov/Push-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#Extend-the-PushKFirebaseService)
-1. [Start using the SDK](https://github.com/kirillkotov/Push-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#start-using-the-sdk)
-1. [More](https://github.com/kirillkotov/Push-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#for-more-usage-information---please-see)
+1. [Add Firebase cloud messaging to your project](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#add-firebase-cloud-messaging-to-your-project)
+1. [Get credentials for your app](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#get-credentials-for-your-app)
+1. [Add the SDK to your project](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#Add-the-SDK-to-your-project)
+1. [Extend the PushKFirebaseService](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#Extend-the-PushKFirebaseService)
+1. [Start using the SDK](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#start-using-the-sdk)
+1. [More](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Setting-up-your-project-to-work-with-the-SDK#for-more-usage-information---please-see)
 
 ## Add Firebase cloud messaging to your project
 
@@ -196,5 +196,5 @@ Log.d("TAG", answer0.toString())
 `Note:` By default, notifications would only appear when your application is in background.
 
 ## For more usage information - please see:
-* [Receiving push messages and showing notifications](https://github.com/kirillkotov/Push-SDK-Android/wiki/Receiving-push-messages-and-showing-notifications)
-* [SDK method reference page](https://github.com/kirillkotov/Push-SDK-Android/wiki/SDK-methods)
+* [Receiving push messages and showing notifications](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/Receiving-push-messages-and-showing-notifications)
+* [SDK method reference page](https://github.com/Incuube/Hyber-GMS-SDK-Android/wiki/SDK-methods)
