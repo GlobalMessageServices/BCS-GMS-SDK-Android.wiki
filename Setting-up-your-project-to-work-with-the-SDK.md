@@ -199,7 +199,7 @@ val answer1 = pushSDK.registerNewDevice(
     "appFingerprint", //APP fingerprint that you would be provided with
     "userMsisdn", //Device's phone number
     "userPassword", //password, associated with Device's phone number (legacy - it is unused, you can put any value)
-    "firebaseToken" //your firebase cloud messaging token  (Optional)
+    "firebaseToken" //your FCM registration token (Optional - you can call the method without specifying it)
 )
 Log.d("TAG", answer1.toString())
 ```
