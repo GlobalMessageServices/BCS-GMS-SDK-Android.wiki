@@ -173,7 +173,7 @@ val answer1 = pushSDK.registerNewDevice(
     "clientAPIKey",  //API key that you would be provided with
     "appFingerprint", //APP fingerprint that you would be provided with
     "88002000600", //Device's phone number
-    "UserPassword" //password, associated with Device's phone number
+    "UserPassword" //password, associated with Device's phone number (legacy - it is unused, you can put any value)
 )
 Log.d("TAG", answer1.toString())
 ```
@@ -198,7 +198,7 @@ val answer1 = pushSDK.registerNewDevice(
     "clientAPIKey",  //API key that you would be provided with
     "appFingerprint", //APP fingerprint that you would be provided with
     "userMsisdn", //Device's phone number
-    "userPassword", //password, associated with Device's phone number
+    "userPassword", //password, associated with Device's phone number (legacy - it is unused, you can put any value)
     "firebaseToken" //your firebase cloud messaging token  (Optional)
 )
 Log.d("TAG", answer1.toString())
