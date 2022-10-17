@@ -50,7 +50,7 @@ Read more at: https://firebase.google.com/docs/android/learn-more
 		}
 	}
 ```
-## Get credentials for your app using Android Studio
+## Get credentials for your app
 ### Provide your firebase project's cloud messaging server key and application fingerpint to the PushSDK representative, and obtain required credentials to work with the SDK
 ![image](https://user-images.githubusercontent.com/112561176/193266741-102adcdc-9492-44e6-abc7-82116f4e775f.png)
 ![image](https://user-images.githubusercontent.com/112561176/193266760-a19e6e64-79aa-4534-ab8e-2beb866769ea.png)
